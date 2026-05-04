@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+  "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.example.musicremotewatcher</string>
+    <key>ProgramArguments</key>
+    <array>
+        <string>/usr/bin/python3</string>
+        <string>/path/to/flipperzero-firmware/scripts/music_remote_watcher.py</string>
+    </array>
+    <key>RunAtLoad</key>
+    <true/>
+    <key>KeepAlive</key>
+    <true/>
+    <key>StandardOutPath</key>
+    <string>/tmp/music_remote_watcher.log</string>
+    <key>StandardErrorPath</key>
+    <string>/tmp/music_remote_watcher.err</string>
+    <key>WorkingDirectory</key>
+    <string>/path/to/flipperzero-firmware</string>
+</dict>
+</plist>
