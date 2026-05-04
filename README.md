@@ -2,10 +2,20 @@
 
 Control Spotify or Apple Music from a Flipper Zero.
 
+![Flipper Music Remote preview](assets/preview.jpg)
+
 Flipper Music Remote is an external Flipper app plus a small macOS bridge. The
 Flipper shows the current track, artist, album, progress, and a tiny monochrome
 dithered album cover. The buttons control playback and volume, while the Mac
 bridge handles Spotify / Apple Music automation and streams state over RPC.
+
+## Disclaimer
+
+This is an experimental Flipper app and host bridge. It works, but it may still
+be buggy, can disconnect, and may occasionally crash or lock up the Flipper app
+while the bridge is being started, stopped, or interrupted. If that happens,
+unplug/replug the device or restart the app/bridge. Use it as a fun prototype,
+not as polished production software.
 
 ## Features
 
@@ -152,4 +162,3 @@ CLOSED||
 - If artwork cannot be read, the Flipper shows a fallback music-note icon.
 - The `liked` and `shuffle` fields remain in `STATE` for protocol compatibility,
   but the current UI intentionally exposes only reliable playback controls.
-
